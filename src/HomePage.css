@@ -1,0 +1,38 @@
+.home-wrapper {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  font-family: sans-serif;
+}
+
+.home-header {
+  background-color: #6c47ff;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+.home-main {
+  flex: 1;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.start-button {
+  margin-top: 20px;
+  display: inline-block;
+  background-color: #6c47ff;
+  color: white;
+  padding: 12px 24px;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+.home-footer {
+  background-color: #f1f1f1;
+  color: #555;
+  text-align: center;
+  padding: 15px;
+}
+

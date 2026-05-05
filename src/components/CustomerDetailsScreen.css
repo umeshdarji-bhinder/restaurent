@@ -1,0 +1,38 @@
+/* Add this to fix placeholder visibility */
+input::placeholder {
+  color: #ffffff;
+  opacity: 0.8;
+}
+
+/* Optional fade-in animation */
+.fade-in {
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+.fade-in-left {
+  animation: slideInLeft 0.6s ease-in-out;
+}
+
+.fade-in-right {
+  animation: slideInRight 0.6s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideInLeft {
+  from { transform: translateX(-50px); opacity: 0; }
+  to { transform: translateX(0); opacity: 1; }
+}
+
+@keyframes slideInRight {
+  from { transform: translateX(50px); opacity: 0; }
+  to { transform: translateX(0); opacity: 1; }
+}
+
+.button-animate:active {
+  transform: scale(0.95);
+  transition: transform 0.1s ease-in-out;
+}

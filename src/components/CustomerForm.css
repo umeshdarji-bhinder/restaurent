@@ -1,0 +1,87 @@
+.customer-form-wrapper {
+  position: fixed;
+  top: 60px;
+  left: 0;
+  width: 340px;
+  max-height: 90vh;
+  overflow-y: auto;
+  background-color: #ffffff;
+  box-shadow: 4px 0 12px rgba(0, 0, 0, 0.2);
+  border-radius: 0 12px 12px 0;
+  z-index: 1000;
+  animation: slideInLeft 0.3s ease forwards;
+  padding: 24px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+@keyframes slideInLeft {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+.customer-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.form-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.form-header h2 {
+  font-size: 20px;
+  color: #2c3e50;
+}
+
+.close-btn {
+  background: none;
+  border: none;
+  font-size: 26px;
+  color: #e74c3c;
+  cursor: pointer;
+}
+
+.customer-form input {
+  padding: 10px 12px;
+  border: 1.5px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.customer-form input:focus {
+  border-color: #3498db;
+}
+
+.dob-label {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #34495e;
+  margin-top: 10px;
+}
+
+.submit-btn {
+  padding: 12px;
+  background-color: #2980b9;
+  color: #fff;
+  border: none;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 10px;
+  box-shadow: 0 4px 10px rgba(41, 128, 185, 0.3);
+}
+
+.submit-btn:hover {
+  background-color: #1f6391;
+}
+

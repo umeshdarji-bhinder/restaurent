@@ -1,0 +1,113 @@
+/* Layout split: side-by-side */
+.aditem-layout {
+  display: flex;
+  padding: 40px;
+  gap: 40px;
+  background: #fff;
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+
+/* Left: Image upload area */
+.aditem-left {
+  flex: 1;
+}
+
+.aditem-left h3 {
+  font-size: 16px;
+  margin-bottom: 16px;
+}
+
+.upload-box {
+  border: 2px dashed #ccc;
+  padding: 40px;
+  text-align: center;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+.upload-icon {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.browse-text {
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+/* Right: Form section */
+.aditem-right {
+  flex: 2;
+}
+
+.aditem-right h3 {
+  font-size: 16px;
+  margin-bottom: 16px;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  font-size: 14px;
+  margin-bottom: 6px;
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+  padding: 10px 14px;
+  font-size: 14px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  background-color: #fff;
+}
+
+textarea {
+  resize: vertical;
+}
+
+/* Buttons */
+.form-buttons {
+  margin-top: 30px;
+  display: flex;
+  gap: 16px;
+}
+
+.save-btn,
+.cancel-btn {
+  padding: 10px 20px;
+  font-size: 14px;
+  border: none;
+  border-radius: 6px;
+  background-color: #eaeaea;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.save-btn:hover,
+.cancel-btn:hover {
+  background-color: #d5d5d5;
+}
+
+/* Responsive: stack on smaller screens */
+@media (max-width: 768px) {
+  .aditem-layout {
+    flex-direction: column;
+    padding: 20px;
+  }
+
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
